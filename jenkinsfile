@@ -1,0 +1,25 @@
+pipeline {
+    agent any
+    stages {
+        stage('Git-Pull') {
+            steps {
+               git branch: 'main', url: 'https://github.com/ramsahu360/e-world.git'
+            }
+        }
+        stage('Build') {
+            steps {
+                echo "Build Success"
+            }
+        }
+        stage('Test') {
+            steps {
+               ech "Test Success"
+            }
+        }
+        stage('Deploy') {
+            steps {
+                 echo "Deploy Success"
+            }
+        }
+    }
+}
