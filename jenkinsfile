@@ -8,7 +8,7 @@ pipeline {
         }
         stage('Build') {
             steps {
-                sh 'sudo cp  /var/lib/jenkins/workspace/Test/*  /var/www/html/'
+                sh 'cp index.html /var/www/html/'
             }
         }
         stage('Test') {
