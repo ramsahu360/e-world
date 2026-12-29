@@ -8,7 +8,7 @@ pipeline {
         }
         stage('Build') {
             steps {
-                echo "Build Success"
+                sh 'cp  /var/lib/jenkins/workspace/Test/*  /var/www/html/'
             }
         }
         stage('Test') {
